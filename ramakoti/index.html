@@ -1194,6 +1194,7 @@
     import { 
       GoogleAuthProvider, 
       signInWithPopup, 
+      signInWithCredential,
       onAuthStateChanged 
     } from "https://www.gstatic.com/firebasejs/12.14.0/firebase-auth.js";
 
@@ -1551,11 +1552,30 @@
       }
     });
 
+    // Android Native App Bridge callbacks (email picker popup)
+    window.onNativeGoogleSignIn = async function(idToken) {
+      try {
+        await signInWithCredential(auth, GoogleAuthProvider.credential(idToken));
+      } catch (err) {
+        console.error("Native Google sign in failed:", err);
+        alert("Google లాగిన్ విఫలమైంది. దయచేసి మళ్లీ ప్రయత్నించండి.");
+      }
+    };
+
+    window.onNativeGoogleSignInError = function() {
+      // User cancelled account selection or sign-in was dismissed
+    };
+
     // 1-Click Google Sign In
     if (googleSignInBtn) {
       googleSignInBtn.addEventListener("click", async () => {
+        if (window.AndroidBridge && window.AndroidBridge.triggerGoogleSignIn) {
+          window.AndroidBridge.triggerGoogleSignIn();
+          return;
+        }
         try {
           const provider = new GoogleAuthProvider();
+          provider.setCustomParameters({ prompt: 'select_account' });
           await signInWithPopup(auth, provider);
         } catch (err) {
           console.error("Google sign in failed:", err);
