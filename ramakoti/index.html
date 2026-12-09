@@ -1340,9 +1340,16 @@
         const name = item.name || item.displayName || "శ్రీ రామభక్తులు";
         const countStr = formatIndianNumber(item.count || 0);
 
+        const safeName = String(name)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+
         let avatarHtml = `<div class="rk-lb-avatar"><span>🙏</span></div>`;
         if (item.photoURL) {
-          avatarHtml = `<img src="${item.photoURL}" alt="${name}" class="rk-lb-avatar" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=\\'rk-lb-avatar\\'><span>🙏</span></div>'">`;
+          avatarHtml = `<img src="${item.photoURL}" alt="${safeName}" class="rk-lb-avatar" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=\\'rk-lb-avatar\\'><span>🙏</span></div>'">`;
         } else {
           const letter = (name.replace(/[^a-zA-Z0-9]/g, "").charAt(0) || "🙏").toUpperCase();
           avatarHtml = `<div class="rk-lb-avatar"><span>${letter}</span></div>`;
@@ -1355,7 +1362,7 @@
               ${avatarHtml}
               <div class="rk-lb-user-meta">
                 <div class="rk-lb-name">
-                  <span>${name}</span>
+                  <span>${safeName}</span>
                   ${isMe ? '<span class="rk-lb-you-tag">మీరు</span>' : ''}
                 </div>
               </div>
@@ -1724,10 +1731,7 @@
         try { navigator.vibrate(35); } catch(e) {}
       }
 
-      // 1. Update session & local counters immediately (Zero lag)
-      sessionCount += countToAdd;
-      sessionCountText.textContent = sessionCount;
-
+      // 1. Update local personal & global counters immediately (Zero lag)
       personalTotal += countToAdd;
       personalCountVal.textContent = formatIndianNumber(personalTotal);
 
@@ -1777,26 +1781,40 @@
       const photo = currentUser.photoURL || "";
       const email = currentUser.email || "";
 
+      // 1. Personal count increment in users/{uid} (stores profile username as both 'name' and 'displayName')
+      if (pInc > 0) {
+        try {
+          const userRef = doc(db, "users", currentUser.uid);
+          await setDoc(userRef, {
+            name: profileName,
+            displayName: profileName,
+            email: email,
+            photoURL: photo,
+            ramakotiCount: increment(pInc),
+            lastRamakotiAt: serverTimestamp()
+          }, { merge: true });
+        } catch (err) {
+          console.error("Firestore Ramakoti user sync error:", err);
+          pendingPersonalIncrement += pInc;
+        }
+      }
+
+      // 2. Global count increment in ramakoti/global
+      if (gInc > 0) {
+        try {
+          const globalRef = doc(db, "ramakoti", "global");
+          await setDoc(globalRef, {
+            completedCount: increment(gInc),
+            lastUpdated: serverTimestamp()
+          }, { merge: true });
+        } catch (err) {
+          console.error("Firestore Ramakoti global sync error:", err);
+          pendingGlobalIncrement += gInc;
+        }
+      }
+
+      // 3. Real-Time Leaderboard in ramakoti_leaderboard/{uid}
       try {
-        // 1. Personal count increment in users/{uid} (stores profile username as both 'name' and 'displayName')
-        const userRef = doc(db, "users", currentUser.uid);
-        await setDoc(userRef, {
-          name: profileName,
-          displayName: profileName,
-          email: email,
-          photoURL: photo,
-          ramakotiCount: increment(pInc),
-          lastRamakotiAt: serverTimestamp()
-        }, { merge: true });
-
-        // 2. Global count increment in ramakoti/global
-        const globalRef = doc(db, "ramakoti", "global");
-        await setDoc(globalRef, {
-          completedCount: increment(gInc),
-          lastUpdated: serverTimestamp()
-        }, { merge: true });
-
-        // 3. Real-Time Leaderboard in ramakoti_leaderboard/{uid}
         const lbRef = doc(db, "ramakoti_leaderboard", currentUser.uid);
         await setDoc(lbRef, {
           uid: currentUser.uid,
@@ -1807,18 +1825,21 @@
           count: personalTotal,
           updatedAt: serverTimestamp()
         }, { merge: true });
-
       } catch (err) {
-        console.error("Firestore Ramakoti sync error:", err);
-        pendingPersonalIncrement += pInc;
-        pendingGlobalIncrement += gInc;
+        console.error("Firestore Ramakoti leaderboard sync error:", err);
       }
     }
 
-    window.addEventListener("beforeunload", () => {
+    function flushPendingIfNeeded() {
       if (pendingPersonalIncrement > 0 || pendingGlobalIncrement > 0) {
         flushBatchSave();
       }
+    }
+
+    window.addEventListener("beforeunload", flushPendingIfNeeded);
+    window.addEventListener("pagehide", flushPendingIfNeeded);
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") flushPendingIfNeeded();
     });
 
     /* =====================================================
