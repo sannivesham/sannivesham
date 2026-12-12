@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>శ్రీరామకోటి నామలేఖనం • అఖండ కోటి రామనామ మహాయజ్ఞం | సన్నివేశం</title>
-  
+
   <meta name="description" content="అఖండ శ్రీరామకోటి నామలేఖన మహాయజ్ఞం — భక్తిశ్రద్ధలతో రామనామాన్ని లిఖించి, కోటి రామనామాల మహా సంకల్పంలో మీ వంతు సమర్పణ చేయండి. రియల్-టైమ్ కౌంటర్ మరియు లైవ్ లీడర్‌బోర్డ్.">
   <meta name="keywords" content="రామకోటి, శ్రీరామకోటి, Ramakoti, Sri Rama Koti, రామనామం, Rama Nama, సన్నివేశం, Sannivesham">
   <meta name="author" content="సన్నివేశం (Sannivesham)">
@@ -30,7 +30,7 @@
       --rk-crimson: #d62828;
       --rk-deep-maroon: #160803;
       --rk-bg-dark: #0a0402;
-      --rk-card-bg: rgba(24, 12, 6, 0.82);
+      --rk-card-bg: rgba(24, 12, 6, 0.84);
       --rk-card-border: rgba(255, 209, 102, 0.28);
       --rk-text-light: #fff8eb;
       --rk-text-muted: #d8c2a7;
@@ -65,25 +65,22 @@
       transition: filter 0.5s ease;
     }
 
-    /* Desktop Background */
     @media (min-width: 769px) {
       .rk-bg-layer {
-        background-image: 
+        background-image:
           radial-gradient(circle at 50% 20%, rgba(255, 159, 28, 0.18), transparent 70%),
           url('images/bg-desktop.jpg');
       }
     }
 
-    /* Mobile Background */
     @media (max-width: 768px) {
       .rk-bg-layer {
-        background-image: 
+        background-image:
           radial-gradient(circle at 50% 15%, rgba(255, 159, 28, 0.22), transparent 60%),
           url('images/bg-mobile.jpg');
       }
     }
 
-    /* Ambient Canvas overlay for golden glowing dust particles */
     #ambientCanvas {
       position: fixed;
       inset: 0;
@@ -91,7 +88,6 @@
       pointer-events: none;
     }
 
-    /* Container */
     .rk-container {
       max-width: 960px;
       margin: 0 auto;
@@ -100,7 +96,7 @@
       z-index: 1;
     }
 
-    /* Top Navigation Bar (Clean & Perfectly Aligned) */
+    /* Top Navigation Bar */
     .rk-navbar {
       display: flex;
       justify-content: space-between;
@@ -113,7 +109,6 @@
       border: 1px solid rgba(255, 209, 102, 0.25);
       border-radius: 999px;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-      box-sizing: border-box;
       width: 100%;
     }
 
@@ -229,95 +224,7 @@
       line-height: 1.7;
     }
 
-    /* VIEW 1: AUTH GATE (When not logged in) */
-    .rk-auth-gate {
-      background: var(--rk-card-bg);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid var(--rk-card-border);
-      border-radius: 28px;
-      padding: clamp(32px, 5vw, 48px) 24px;
-      text-align: center;
-      max-width: 580px;
-      margin: 0 auto;
-      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.6);
-      animation: fadeIn 0.4s ease-out;
-    }
-
-    .rk-auth-avatar-box {
-      width: 96px;
-      height: 96px;
-      margin: 0 auto 20px;
-      border-radius: 50%;
-      padding: 4px;
-      background: linear-gradient(135deg, var(--rk-gold), var(--rk-saffron));
-      box-shadow: 0 0 28px rgba(255, 209, 102, 0.4);
-    }
-
-    .rk-auth-avatar-img {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center 30%;
-      display: block;
-    }
-
-    .rk-auth-title {
-      font-size: 1.7rem;
-      font-weight: 800;
-      color: #fff4dd;
-      margin-bottom: 10px;
-    }
-
-    .rk-auth-desc {
-      font-size: 1.02rem;
-      color: var(--rk-text-muted);
-      line-height: 1.65;
-      margin-bottom: 28px;
-    }
-
-    .rk-google-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      width: 100%;
-      max-width: 380px;
-      padding: 14px 24px;
-      background: #ffffff;
-      color: #1f1f1f;
-      border: none;
-      border-radius: 999px;
-      font-family: "Outfit", sans-serif;
-      font-size: 1.05rem;
-      font-weight: 700;
-      cursor: pointer;
-      box-shadow: 0 6px 22px rgba(255, 255, 255, 0.25);
-      transition: all 0.25s ease;
-    }
-
-    .rk-google-btn:hover {
-      background: #f5f5f5;
-      transform: translateY(-2px);
-      box-shadow: 0 8px 28px rgba(255, 255, 255, 0.35);
-    }
-
-    .rk-google-icon {
-      width: 22px;
-      height: 22px;
-    }
-
-    .rk-profile-alt-link {
-      display: inline-block;
-      margin-top: 18px;
-      color: var(--rk-gold);
-      font-size: 0.92rem;
-      text-decoration: underline;
-      cursor: pointer;
-    }
-
-    /* VIEW 2: WRITER INTERFACE (Logged in) */
+    /* Counter Cards */
     .rk-counter-section {
       display: flex;
       flex-direction: column;
@@ -325,7 +232,6 @@
       margin-bottom: 26px;
     }
 
-    /* 1. Master Countdown Card (1 Crore Decreasing Live) */
     .rk-master-card {
       background: linear-gradient(145deg, rgba(32, 16, 7, 0.88), rgba(16, 8, 3, 0.94));
       backdrop-filter: blur(14px);
@@ -428,14 +334,117 @@
       font-size: 0.82rem;
       color: var(--rk-text-muted);
       font-family: "Outfit", sans-serif;
+      gap: 8px;
+      flex-wrap: wrap;
     }
 
-    /* 2. Personal Written Counter Card */
+    /* Auth Gate & Loading State */
+    .rk-auth-loading {
+      text-align: center;
+      padding: 26px;
+      color: var(--rk-gold);
+      font-size: 0.98rem;
+      font-weight: 600;
+    }
+
+    .rk-auth-gate {
+      background: var(--rk-card-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--rk-card-border);
+      border-radius: 28px;
+      padding: clamp(32px, 5vw, 48px) 24px;
+      text-align: center;
+      max-width: 580px;
+      margin: 0 auto 28px;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.6);
+      animation: fadeIn 0.35s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .rk-auth-avatar-box {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(135deg, var(--rk-gold), var(--rk-saffron));
+      box-shadow: 0 0 28px rgba(255, 209, 102, 0.4);
+    }
+
+    .rk-auth-avatar-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 30%;
+      display: block;
+    }
+
+    .rk-auth-title {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: #fff4dd;
+      margin-bottom: 10px;
+    }
+
+    .rk-auth-desc {
+      font-size: 1rem;
+      color: var(--rk-text-muted);
+      line-height: 1.65;
+      margin-bottom: 26px;
+    }
+
+    .rk-google-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      max-width: 380px;
+      padding: 14px 24px;
+      background: #ffffff;
+      color: #1f1f1f;
+      border: none;
+      border-radius: 999px;
+      font-family: "Outfit", sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 6px 22px rgba(255, 255, 255, 0.25);
+      transition: all 0.25s ease;
+    }
+
+    .rk-google-btn:hover {
+      background: #f5f5f5;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(255, 255, 255, 0.35);
+    }
+
+    .rk-google-icon {
+      width: 22px;
+      height: 22px;
+    }
+
+    .rk-profile-alt-link {
+      display: inline-block;
+      margin-top: 18px;
+      color: var(--rk-gold);
+      font-size: 0.92rem;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    /* Personal Counter Card */
     .rk-personal-card {
-      background: rgba(24, 12, 6, 0.78);
+      background: rgba(24, 12, 6, 0.8);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 209, 102, 0.22);
+      border: 1px solid rgba(255, 209, 102, 0.24);
       border-radius: 20px;
       padding: 18px 24px;
       display: grid;
@@ -491,6 +500,12 @@
       line-height: 1;
       font-feature-settings: "tnum";
       font-variant-numeric: tabular-nums;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .rk-personal-count-val.bump {
+      transform: scale(1.1);
+      color: #ffffff;
     }
 
     .rk-personal-count-lbl {
@@ -499,9 +514,9 @@
       margin-top: 3px;
     }
 
-    /* 3. Sacred Writing Box Section */
+    /* Writer Box */
     .rk-writer-card {
-      background: rgba(26, 13, 6, 0.82);
+      background: rgba(26, 13, 6, 0.84);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       border: 1.5px solid rgba(255, 209, 102, 0.35);
@@ -512,7 +527,6 @@
       text-align: center;
     }
 
-    /* Allowed Letters Rule Banner */
     .rk-rule-banner {
       display: inline-flex;
       align-items: center;
@@ -527,6 +541,7 @@
       max-width: 95%;
       line-height: 1.5;
       text-align: left;
+      transition: box-shadow 0.25s ease, border-color 0.25s ease;
     }
 
     .rk-rule-highlight {
@@ -540,7 +555,6 @@
       border: 1px solid rgba(255, 209, 102, 0.4);
     }
 
-    /* Sacred Text Input */
     .rk-input-wrapper {
       position: relative;
       max-width: 620px;
@@ -574,21 +588,21 @@
     .rk-text-input::placeholder {
       font-size: clamp(0.92rem, 2.2vw, 1.1rem);
       letter-spacing: 0px;
-      color: rgba(255, 244, 221, 0.4);
+      color: rgba(255, 244, 221, 0.42);
       font-weight: 500;
     }
 
-    /* Quick Virtual Tap Keys Bar */
+    /* Virtual Tap Keys */
     .rk-virtual-keys {
       display: flex;
       justify-content: center;
       gap: 10px;
-      margin-bottom: 20px;
+      margin-bottom: 14px;
       flex-wrap: wrap;
     }
 
     .rk-key-btn {
-      background: linear-gradient(145deg, rgba(38, 22, 12, 0.9), rgba(20, 11, 5, 0.92));
+      background: linear-gradient(145deg, rgba(38, 22, 12, 0.92), rgba(20, 11, 5, 0.94));
       border: 1.5px solid rgba(255, 209, 102, 0.35);
       color: #ffd166;
       font-family: "Outfit", sans-serif;
@@ -597,7 +611,7 @@
       padding: 12px 22px;
       border-radius: 14px;
       cursor: pointer;
-      transition: all 0.18s ease;
+      transition: all 0.16s ease;
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
       min-width: 58px;
       text-align: center;
@@ -612,7 +626,7 @@
     }
 
     .rk-key-btn:active {
-      transform: translateY(1px);
+      transform: translateY(1px) scale(0.97);
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
     }
 
@@ -623,11 +637,6 @@
       font-weight: 700;
       padding: 12px 20px;
       min-width: 90px;
-    }
-
-    .rk-key-space:hover {
-      background: rgba(255, 209, 102, 0.2);
-      border-color: var(--rk-gold);
     }
 
     .rk-key-submit {
@@ -647,9 +656,17 @@
     }
 
     .rk-key-backspace {
-      background: rgba(214, 40, 40, 0.2);
-      border-color: rgba(214, 40, 40, 0.5);
+      background: rgba(214, 40, 40, 0.22);
+      border-color: rgba(214, 40, 40, 0.52);
       color: #ff8b8b;
+    }
+
+    .rk-sync-status {
+      font-size: 0.84rem;
+      color: var(--rk-text-muted);
+      min-height: 20px;
+      margin-top: 6px;
+      opacity: 0.9;
     }
 
     /* Floating ripple +1 feedback */
@@ -672,9 +689,9 @@
       100% { opacity: 0; transform: translate(-50%, -90px) scale(0.9); }
     }
 
-    /* 4. Leaderboard Card (Live Real-Time Top 10) */
+    /* Leaderboard Card */
     .rk-leaderboard-card {
-      background: rgba(22, 13, 6, 0.82);
+      background: rgba(22, 13, 6, 0.84);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border: 1px solid rgba(255, 209, 102, 0.25);
@@ -747,7 +764,7 @@
       background: rgba(30, 17, 8, 0.7);
       border: 1px solid rgba(255, 209, 102, 0.15);
       border-radius: 16px;
-      transition: all 0.3s cubic-bezier(0.2, 0, 0.2, 1);
+      transition: all 0.25s ease;
       position: relative;
       overflow: hidden;
     }
@@ -843,6 +860,7 @@
       background: linear-gradient(135deg, #ff9f1c, #d48b00);
       color: #120803;
       letter-spacing: 0.4px;
+      flex-shrink: 0;
     }
 
     .rk-lb-score-box {
@@ -856,12 +874,12 @@
       color: #ffd166;
       font-family: "Outfit", sans-serif;
       line-height: 1.1;
-      transition: transform 0.2s ease;
+      transition: transform 0.2s ease, color 0.2s ease;
     }
 
     .rk-lb-score-val.bump {
       transform: scale(1.15);
-      color: #fff;
+      color: #ffffff;
     }
 
     .rk-lb-unit {
@@ -879,15 +897,18 @@
       border-radius: 16px;
       margin: 8px 0;
     }
+
     .rk-lb-empty-icon {
       font-size: 2rem;
       margin-bottom: 6px;
     }
+
     .rk-lb-empty-text {
       font-size: 0.95rem;
       font-weight: 700;
       color: #ffd166;
     }
+
     .rk-lb-empty-sub {
       font-size: 0.82rem;
       color: rgba(255, 255, 255, 0.6);
@@ -909,7 +930,7 @@
       font-weight: 600;
     }
 
-    /* Responsive */
+    /* Mobile Responsive */
     @media (max-width: 640px) {
       .rk-container {
         padding: max(calc(env(safe-area-inset-top, 0px) + 20px), 20px) 12px 60px;
@@ -954,9 +975,7 @@
         padding: 10px 16px;
         font-size: 0.92rem;
       }
-      .rk-master-card {
-        padding: 24px 16px;
-      }
+      .rk-master-card,
       .rk-writer-card {
         padding: 24px 16px;
       }
@@ -991,15 +1010,12 @@
 </head>
 <body>
 
-  <!-- Ambient Dynamic Background Layer -->
   <div class="rk-bg-layer"></div>
-
-  <!-- Ambient Golden Dust Canvas -->
   <canvas id="ambientCanvas"></canvas>
 
   <div class="rk-container">
 
-    <!-- Top Navigation (Clean, aligned, no clumsiness) -->
+    <!-- Top Navigation -->
     <nav class="rk-navbar">
       <a href="../" class="rk-back-btn">
         <span class="rk-back-arrow">←</span>
@@ -1012,7 +1028,7 @@
       </a>
     </nav>
 
-    <!-- Header (Prose without Sanskrit mantra) -->
+    <!-- Header -->
     <header class="rk-header">
       <div class="rk-header-badge">
         <span class="rk-pulse-dot"></span>
@@ -1024,7 +1040,7 @@
       </p>
     </header>
 
-    <!-- 1. Top Master Box: 1 Crore Real-Time Countdown (Decreasing - Always Visible) -->
+    <!-- Master Global Countdown (1 Crore Decreasing Live) -->
     <section class="rk-counter-section">
       <div class="rk-master-card">
         <div class="rk-master-tag">
@@ -1039,7 +1055,6 @@
           <span class="rk-countdown-unit">నామాలు</span>
         </div>
 
-        <!-- Visual Progress Bar -->
         <div class="rk-progress-container">
           <div class="rk-progress-track">
             <div class="rk-progress-fill" id="globalProgressFill"></div>
@@ -1052,9 +1067,12 @@
       </div>
     </section>
 
-    <!-- ========================================================
-         VIEW 1: AUTH GATE (Visible only when user is NOT logged in)
-    ======================================================== -->
+    <!-- Auth Checking Loader -->
+    <div id="authLoadingView" class="rk-auth-loading">
+      ⏳ మీ ఖాతా వివరాలను పరిశీలిస్తున్నాము...
+    </div>
+
+    <!-- VIEW 1: AUTH GATE -->
     <section id="authGateView" class="rk-auth-gate" style="display: none;">
       <div class="rk-auth-avatar-box">
         <img src="images/rama.jpg?v=20261122" alt="శ్రీరామచంద్రుడు" class="rk-auth-avatar-img" onerror="this.src='../images/logo.png'">
@@ -1063,8 +1081,8 @@
       <p class="rk-auth-desc">
         శ్రీరామకోటి నామలేఖనం ప్రారంభించడానికి దయచేసి లాగిన్ అవ్వండి. మీ నామలేఖన సంఖ్య భద్రపరచబడి, ఏ పరికరం (Mobile/Laptop) నుంచైనా కొనసాగుతుంది.
       </p>
-      
-      <button id="googleSignInBtn" class="rk-google-btn">
+
+      <button id="googleSignInBtn" class="rk-google-btn" type="button">
         <svg class="rk-google-icon" viewBox="0 0 24 24">
           <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
           <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
@@ -1079,12 +1097,10 @@
       </div>
     </section>
 
-    <!-- ========================================================
-         VIEW 2: RAMAKOTI WRITER INTERFACE (Visible when Logged in)
-    ======================================================== -->
+    <!-- VIEW 2: RAMAKOTI WRITER INTERFACE -->
     <main id="writerView" style="display: none;">
 
-      <!-- Personal Written Counter Box -->
+      <!-- Personal Counter Card -->
       <section class="rk-counter-section" style="margin-bottom: 24px;">
         <div class="rk-personal-card">
           <div class="rk-personal-avatar" id="personalAvatar">
@@ -1103,7 +1119,6 @@
 
       <!-- Sacred Writer Card -->
       <section class="rk-writer-card">
-        <!-- Rule Notice Banner -->
         <div class="rk-rule-banner">
           <span>📌</span>
           <div>
@@ -1112,40 +1127,43 @@
           </div>
         </div>
 
-        <!-- Sacred Writing Box (Auto-focuses keyboard on tap/click) -->
-        <div class="rk-input-wrapper">
-          <input 
-            type="text" 
-            id="ramaInput" 
-            class="rk-text-input" 
-            placeholder="ఇక్కడ 'SRIRAMA' అని టైప్ చేయండి... (Space లేదా Enter నొక్కండి)"
-            autocomplete="off"
-            autocorrect="off"
-            autocapitalize="characters"
-            spellcheck="false"
-          >
-        </div>
+        <form id="writerForm" novalidate>
+          <div class="rk-input-wrapper">
+            <input
+              type="text"
+              id="ramaInput"
+              class="rk-text-input"
+              placeholder="ఇక్కడ 'SRIRAMA' అని టైప్ చేయండి... (Space లేదా Enter నొక్కండి)"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="characters"
+              spellcheck="false"
+              enterkeyhint="done"
+            >
+          </div>
 
-        <!-- Virtual Tap Keys (S R I R A M A + Space + Backspace + Submit) -->
-        <div class="rk-virtual-keys">
-          <button type="button" class="rk-key-btn" data-char="S">S</button>
-          <button type="button" class="rk-key-btn" data-char="R">R</button>
-          <button type="button" class="rk-key-btn" data-char="I">I</button>
-          <button type="button" class="rk-key-btn" data-char="R">R</button>
-          <button type="button" class="rk-key-btn" data-char="A">A</button>
-          <button type="button" class="rk-key-btn" data-char="M">M</button>
-          <button type="button" class="rk-key-btn" data-char="A">A</button>
-          <button type="button" class="rk-key-btn rk-key-space" id="spaceBtn" title="Space">⎵ స్పేస్</button>
-          <button type="button" class="rk-key-btn rk-key-backspace" id="backspaceBtn" title="Backspace">⌫</button>
-          <button type="button" class="rk-key-btn rk-key-submit" id="submitBtn">
-            <span>సమర్పించు (↵)</span>
-          </button>
-        </div>
+          <div class="rk-virtual-keys">
+            <button type="button" class="rk-key-btn" data-char="S">S</button>
+            <button type="button" class="rk-key-btn" data-char="R">R</button>
+            <button type="button" class="rk-key-btn" data-char="I">I</button>
+            <button type="button" class="rk-key-btn" data-char="R">R</button>
+            <button type="button" class="rk-key-btn" data-char="A">A</button>
+            <button type="button" class="rk-key-btn" data-char="M">M</button>
+            <button type="button" class="rk-key-btn" data-char="A">A</button>
+            <button type="button" class="rk-key-btn rk-key-space" id="spaceBtn" title="Space">⎵ స్పేస్</button>
+            <button type="button" class="rk-key-btn rk-key-backspace" id="backspaceBtn" title="Backspace">⌫</button>
+            <button type="submit" class="rk-key-btn rk-key-submit" id="submitBtn">
+              <span>సమర్పించు (↵)</span>
+            </button>
+          </div>
+        </form>
+
+        <div class="rk-sync-status" id="syncStatusText"></div>
       </section>
 
     </main>
 
-    <!-- 4. Real-Time Leaderboard: Top 10 Devotees (Always Visible to All Devices) -->
+    <!-- Live Top 10 Leaderboard (Always Visible) -->
     <section class="rk-leaderboard-card">
       <div class="rk-lb-header">
         <div class="rk-lb-title-wrap">
@@ -1161,9 +1179,7 @@
         </div>
       </div>
 
-      <div class="rk-lb-list" id="leaderboardList">
-        <!-- Populated dynamically by renderLeaderboard -->
-      </div>
+      <div class="rk-lb-list" id="leaderboardList"></div>
     </section>
 
     <!-- Footer -->
@@ -1176,35 +1192,38 @@
 
   </div>
 
-  <!-- Firebase Scripts -->
+  <!-- Ramakoti Clean Ground-Up Engine -->
   <script type="module">
     import { db, auth } from "../firebase-config.js";
-    import { 
-      doc, 
-      getDoc, 
-      setDoc, 
+    import {
+      doc,
+      getDoc,
+      setDoc,
       collection,
       query,
       orderBy,
       limit,
-      onSnapshot, 
-      increment, 
-      serverTimestamp 
+      onSnapshot,
+      increment,
+      serverTimestamp
     } from "https://www.gstatic.com/firebasejs/12.14.0/firebase-firestore.js";
-    import { 
-      GoogleAuthProvider, 
-      signInWithPopup, 
+    import {
+      GoogleAuthProvider,
+      signInWithPopup,
+      signInWithRedirect,
       signInWithCredential,
-      onAuthStateChanged 
+      onAuthStateChanged
     } from "https://www.gstatic.com/firebasejs/12.14.0/firebase-auth.js";
 
     /* =====================================================
-       1. AMBIENT GOLD PARTICLES CANVAS
+       1. AMBIENT GOLDEN PARTICLES CANVAS
     ===================================================== */
     (function initCanvas() {
       const canvas = document.getElementById("ambientCanvas");
       if (!canvas) return;
       const ctx = canvas.getContext("2d");
+      if (!ctx) return;
+
       let w = canvas.width = window.innerWidth;
       let h = canvas.height = window.innerHeight;
 
@@ -1213,23 +1232,18 @@
         h = canvas.height = window.innerHeight;
       });
 
-      const particles = [];
-      const P_COUNT = 40;
-      for (let i = 0; i < P_COUNT; i++) {
-        particles.push({
-          x: Math.random() * w,
-          y: Math.random() * h,
-          r: Math.random() * 2 + 0.8,
-          speedY: Math.random() * 0.4 + 0.15,
-          speedX: (Math.random() - 0.5) * 0.25,
-          alpha: Math.random() * 0.5 + 0.2
-        });
-      }
+      const particles = Array.from({ length: 36 }, () => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        r: Math.random() * 2 + 0.8,
+        speedY: Math.random() * 0.4 + 0.15,
+        speedX: (Math.random() - 0.5) * 0.25
+      }));
 
       function render() {
         ctx.clearRect(0, 0, w, h);
         ctx.fillStyle = "rgba(255, 209, 102, 0.5)";
-        particles.forEach(p => {
+        for (const p of particles) {
           ctx.beginPath();
           ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
           ctx.fill();
@@ -1238,30 +1252,37 @@
           if (p.y < -10) { p.y = h + 10; p.x = Math.random() * w; }
           if (p.x < -10) p.x = w + 10;
           if (p.x > w + 10) p.x = -10;
-        });
+        }
         requestAnimationFrame(render);
       }
       render();
     })();
 
     /* =====================================================
-       2. RAMAKOTI CONSTANTS & STATE
+       2. CONSTANTS, STATE & DOM REFS
     ===================================================== */
-    const TOTAL_TARGET = 10000000; // 1 Crore = 10,000,000
+    const TOTAL_TARGET = 10000000; // 1 Crore
+    const BATCH_DELAY_MS = 350;
+
     let currentUser = null;
     let currentProfileName = "";
-    let personalTotal = 0;
-    let globalCompleted = 0;
+    let serverPersonalCount = 0;
+    let serverGlobalCount = 0;
     let pendingPersonalIncrement = 0;
     let pendingGlobalIncrement = 0;
+    let isFlushing = false;
     let batchSaveTimer = null;
+    let isComposing = false;
 
-    // Devotee Map for multi-source real-time leaderboard (users + ramakoti_leaderboard)
-    const devoteeMap = new Map();
+    // Separate real-time leaderboard sources so server resets/updates never go stale
+    const lbColMap = new Map();
+    const usersColMap = new Map();
 
-    // Elements
+    // DOM elements
+    const authLoadingView = document.getElementById("authLoadingView");
     const authGateView = document.getElementById("authGateView");
     const writerView = document.getElementById("writerView");
+    const writerForm = document.getElementById("writerForm");
     const globalCountdownVal = document.getElementById("globalCountdownVal");
     const globalProgressFill = document.getElementById("globalProgressFill");
     const globalPercentText = document.getElementById("globalPercentText");
@@ -1272,50 +1293,113 @@
     const submitBtn = document.getElementById("submitBtn");
     const spaceBtn = document.getElementById("spaceBtn");
     const backspaceBtn = document.getElementById("backspaceBtn");
+    const syncStatusText = document.getElementById("syncStatusText");
     const leaderboardList = document.getElementById("leaderboardList");
     const googleSignInBtn = document.getElementById("googleSignInBtn");
 
     /* =====================================================
-       3. NUMBER FORMATTING (Indian numbering system)
+       3. HELPERS & FORMATTING
     ===================================================== */
     function formatIndianNumber(num) {
       if (num === null || num === undefined || isNaN(num)) return "0";
-      const s = Math.floor(Math.max(0, num)).toString();
+      const s = Math.floor(Math.max(0, Number(num))).toString();
       if (s.length <= 3) return s;
-      const last3 = s.substring(s.length - 3);
-      const rest = s.substring(0, s.length - 3);
-      const withCommas = rest.replace(/\B(?=(\d{2})+(?!\d))/g, ",");
-      return withCommas + "," + last3;
+      const last3 = s.slice(-3);
+      const rest = s.slice(0, -3);
+      return rest.replace(/\B(?=(\d{2})+(?!\d))/g, ",") + "," + last3;
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function getDisplayedPersonal() {
+      return Math.max(0, serverPersonalCount + pendingPersonalIncrement);
+    }
+
+    function getDisplayedGlobal() {
+      return Math.max(0, serverGlobalCount + pendingGlobalIncrement);
+    }
+
+    function setSyncStatus(msg, color = "var(--rk-text-muted)") {
+      if (!syncStatusText) return;
+      syncStatusText.textContent = msg;
+      syncStatusText.style.color = color;
+    }
+
+    function getPendingStorageKey(uid) {
+      return `sannivesham_rk_pending_${uid}`;
+    }
+
+    function persistPendingOffline() {
+      if (!currentUser) return;
+      try {
+        if (pendingPersonalIncrement > 0 || pendingGlobalIncrement > 0) {
+          localStorage.setItem(getPendingStorageKey(currentUser.uid), JSON.stringify({
+            p: pendingPersonalIncrement,
+            g: pendingGlobalIncrement
+          }));
+        } else {
+          localStorage.removeItem(getPendingStorageKey(currentUser.uid));
+        }
+      } catch (e) {}
+    }
+
+    function restorePendingOffline(uid) {
+      try {
+        const raw = localStorage.getItem(getPendingStorageKey(uid));
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed && Number.isFinite(parsed.p) && parsed.p > 0) {
+          pendingPersonalIncrement += Math.floor(parsed.p);
+        }
+        if (parsed && Number.isFinite(parsed.g) && parsed.g > 0) {
+          pendingGlobalIncrement += Math.floor(parsed.g);
+        }
+      } catch (e) {}
     }
 
     /* =====================================================
-       4. UPDATE DISPLAYS (REAL-TIME)
+       4. COUNTER & LEADERBOARD RENDERERS
     ===================================================== */
-    function updateGlobalDisplay(completed) {
-      globalCompleted = Math.max(0, completed);
-      const remaining = Math.max(0, TOTAL_TARGET - globalCompleted);
-      globalCountdownVal.textContent = formatIndianNumber(remaining);
-
-      const percent = Math.min(100, (globalCompleted / TOTAL_TARGET) * 100);
-      globalProgressFill.style.width = percent.toFixed(4) + "%";
-      globalPercentText.textContent = percent.toFixed(4) + "% పూర్తయింది (" + formatIndianNumber(globalCompleted) + " రాసినవి)";
+    function renderGlobalCounter() {
+      const completed = getDisplayedGlobal();
+      const remaining = Math.max(0, TOTAL_TARGET - completed);
+      if (globalCountdownVal) {
+        globalCountdownVal.textContent = formatIndianNumber(remaining);
+      }
+      const percent = Math.min(100, (completed / TOTAL_TARGET) * 100);
+      if (globalProgressFill) {
+        globalProgressFill.style.width = percent.toFixed(4) + "%";
+      }
+      if (globalPercentText) {
+        globalPercentText.textContent = percent.toFixed(4) + "% పూర్తయింది (" + formatIndianNumber(completed) + " రాసినవి)";
+      }
     }
 
-    function updatePersonalDisplay(count) {
-      personalTotal = Math.max(0, count);
-      personalCountVal.textContent = formatIndianNumber(personalTotal);
+    function renderPersonalCounter(animate = false) {
+      const total = getDisplayedPersonal();
+      if (personalCountVal) {
+        personalCountVal.textContent = formatIndianNumber(total);
+        if (animate) {
+          personalCountVal.classList.remove("bump");
+          void personalCountVal.offsetWidth;
+          personalCountVal.classList.add("bump");
+          setTimeout(() => personalCountVal.classList.remove("bump"), 220);
+        }
+      }
     }
 
-    /* =====================================================
-       5. LEADERBOARD ENGINE (GENUINE REAL-TIME MULTI-DEVICE SYNC)
-    ===================================================== */
     function renderLeaderboard(list) {
       if (!leaderboardList) return;
-      // Filter ONLY genuine devotees who have actually written (count > 0)
       const validEntries = (list || []).filter(item => item && (item.count || 0) > 0);
       const sorted = validEntries.sort((a, b) => (b.count || 0) - (a.count || 0)).slice(0, 10);
 
-      // If no devotees yet, show clean genuine empty state
       if (sorted.length === 0) {
         leaderboardList.innerHTML = `
           <div class="rk-lb-empty">
@@ -1335,29 +1419,23 @@
         else if (rank === 2) { rankClass = "rk-lb-item-rank-2"; medal = "🥈"; }
         else if (rank === 3) { rankClass = "rk-lb-item-rank-3"; medal = "🥉"; }
 
-        const isMe = currentUser && (item.uid === currentUser.uid);
+        const isMe = currentUser && item.uid === currentUser.uid;
         if (isMe) rankClass += " rk-lb-item-me";
 
-        const name = item.name || item.displayName || "శ్రీ రామభక్తులు";
+        const rawName = item.name || item.displayName || "శ్రీ రామభక్తులు";
+        const safeName = escapeHtml(rawName);
         const countStr = formatIndianNumber(item.count || 0);
 
-        const safeName = String(name)
-          .replace(/&/g, "&amp;")
-          .replace(/</g, "&lt;")
-          .replace(/>/g, "&gt;")
-          .replace(/"/g, "&quot;")
-          .replace(/'/g, "&#39;");
-
-        let avatarHtml = `<div class="rk-lb-avatar"><span>🙏</span></div>`;
+        let avatarHtml;
         if (item.photoURL) {
-          avatarHtml = `<img src="${item.photoURL}" alt="${safeName}" class="rk-lb-avatar" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=\\'rk-lb-avatar\\'><span>🙏</span></div>'">`;
+          avatarHtml = `<img src="${escapeHtml(item.photoURL)}" alt="${safeName}" class="rk-lb-avatar" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=\\'rk-lb-avatar\\'><span>🙏</span></div>'">`;
         } else {
-          const letter = (name.replace(/[^a-zA-Z0-9]/g, "").charAt(0) || "🙏").toUpperCase();
-          avatarHtml = `<div class="rk-lb-avatar"><span>${letter}</span></div>`;
+          const letter = (rawName.replace(/[^a-zA-Z0-9]/g, "").charAt(0) || "🙏").toUpperCase();
+          avatarHtml = `<div class="rk-lb-avatar"><span>${escapeHtml(letter)}</span></div>`;
         }
 
         return `
-          <div class="rk-lb-item ${rankClass}" data-uid="${item.uid}">
+          <div class="rk-lb-item ${rankClass}" data-uid="${escapeHtml(item.uid)}">
             <div class="rk-lb-left">
               <div class="rk-lb-rank-badge">${medal}</div>
               ${avatarHtml}
@@ -1369,7 +1447,7 @@
               </div>
             </div>
             <div class="rk-lb-score-box">
-              <div class="rk-lb-score-val" id="lbScore_${item.uid}">${countStr}</div>
+              <div class="rk-lb-score-val" id="lbScore_${escapeHtml(item.uid)}">${countStr}</div>
               <div class="rk-lb-unit">నామాలు</div>
             </div>
           </div>
@@ -1377,72 +1455,72 @@
       }).join("");
     }
 
-    function updateDevoteeMapAndRender(docs, isLeaderboardCol) {
-      if (!docs) return;
-      docs.forEach(docSnap => {
-        const d = docSnap.data();
-        if (!d) return;
-        const count = isLeaderboardCol ? (d.count || 0) : (d.ramakotiCount || 0);
-        if (count <= 0) return;
+    function mergeAndRenderLeaderboard() {
+      const combined = new Map();
 
-        const uid = docSnap.id;
-        const existing = devoteeMap.get(uid) || {};
-        const resolvedName = (d.name || d.displayName || existing.name || d.email?.split("@")[0] || "శ్రీ రామభక్తులు").trim();
-        const photoURL = d.photoURL || existing.photoURL || "";
-        const finalCount = Math.max(count, existing.count || 0);
+      const mergeSource = (sourceMap) => {
+        for (const [uid, entry] of sourceMap.entries()) {
+          if (!entry || (entry.count || 0) <= 0) continue;
+          const prev = combined.get(uid);
+          if (!prev) {
+            combined.set(uid, { ...entry });
+          } else {
+            combined.set(uid, {
+              uid,
+              name: prev.name || entry.name,
+              displayName: prev.displayName || entry.displayName,
+              photoURL: prev.photoURL || entry.photoURL,
+              count: Math.max(prev.count || 0, entry.count || 0)
+            });
+          }
+        }
+      };
 
-        devoteeMap.set(uid, {
-          uid,
-          name: resolvedName,
-          displayName: resolvedName,
-          photoURL,
-          count: finalCount
-        });
-      });
+      // Prefer profile-enriched users collection and sync with leaderboard collection
+      mergeSource(usersColMap);
+      mergeSource(lbColMap);
 
-      renderFromDevoteeMap();
-    }
-
-    function renderFromDevoteeMap() {
-      // Merge current user's live optimistic local count and profile username
-      if (currentUser && personalTotal > 0) {
-        const existing = devoteeMap.get(currentUser.uid) || {};
-        const myName = currentProfileName || existing.name || currentUser.displayName || currentUser.email?.split("@")[0] || "శ్రీ రామభక్తులు";
-        devoteeMap.set(currentUser.uid, {
-          uid: currentUser.uid,
-          name: myName,
-          displayName: myName,
-          photoURL: currentUser.photoURL || existing.photoURL || "",
-          count: Math.max(personalTotal, existing.count || 0)
-        });
+      // Overlay current signed-in user's authoritative live count & profile username
+      if (currentUser) {
+        const myLiveCount = getDisplayedPersonal();
+        const prev = combined.get(currentUser.uid) || {};
+        const finalCount = Math.max(myLiveCount, prev.count || 0);
+        if (finalCount > 0) {
+          const myName = currentProfileName || prev.name || currentUser.displayName || currentUser.email?.split("@")[0] || "శ్రీ రామభక్తులు";
+          combined.set(currentUser.uid, {
+            uid: currentUser.uid,
+            name: myName,
+            displayName: myName,
+            photoURL: currentUser.photoURL || prev.photoURL || "",
+            count: finalCount
+          });
+        }
       }
 
-      const all = Array.from(devoteeMap.values())
+      const top10 = Array.from(combined.values())
         .filter(item => item && (item.count || 0) > 0)
         .sort((a, b) => (b.count || 0) - (a.count || 0))
         .slice(0, 10);
 
-      renderLeaderboard(all);
+      renderLeaderboard(top10);
     }
 
-    // Initial render of empty list
     renderLeaderboard([]);
 
     /* =====================================================
-       6. GLOBAL & UNIVERSAL REAL-TIME LISTENERS (ALL DEVICES)
+       5. GLOBAL & LEADERBOARD REAL-TIME FIRESTORE LISTENERS
     ===================================================== */
-    // 1. Universal Real-Time Listener for Global 1-Crore Countdown
     try {
       const globalRef = doc(db, "ramakoti", "global");
       onSnapshot(globalRef, (docSnap) => {
         if (docSnap.exists()) {
-          const data = docSnap.data();
-          const completed = (data.completedCount || 0) + pendingGlobalIncrement;
-          updateGlobalDisplay(completed);
+          const data = docSnap.data() || {};
+          serverGlobalCount = Math.max(0, Number(data.completedCount) || 0);
         } else {
+          serverGlobalCount = 0;
           setDoc(globalRef, { completedCount: 0, target: TOTAL_TARGET }, { merge: true }).catch(() => {});
-          updateGlobalDisplay(0 + pendingGlobalIncrement);
         }
+        renderGlobalCounter();
       }, (err) => {
         console.warn("Global count snapshot error:", err);
       });
@@ -1450,8 +1528,6 @@
       console.warn("Error attaching global listener:", e);
     }
 
-    // 2. Universal Real-Time Leaderboard Listeners
-    // Source A: ramakoti_leaderboard collection
     try {
       const lbQuery = query(
         collection(db, "ramakoti_leaderboard"),
@@ -1459,9 +1535,22 @@
         limit(10)
       );
       onSnapshot(lbQuery, (snapshot) => {
-        if (!snapshot.empty) {
-          updateDevoteeMapAndRender(snapshot.docs, true);
-        }
+        lbColMap.clear();
+        snapshot.docs.forEach(docSnap => {
+          const d = docSnap.data() || {};
+          const count = Number(d.count) || 0;
+          if (count > 0) {
+            const resolvedName = (d.name || d.displayName || d.email?.split("@")[0] || "శ్రీ రామభక్తులు").trim();
+            lbColMap.set(docSnap.id, {
+              uid: docSnap.id,
+              name: resolvedName,
+              displayName: resolvedName,
+              photoURL: d.photoURL || "",
+              count
+            });
+          }
+        });
+        mergeAndRenderLeaderboard();
       }, (err) => {
         console.warn("Leaderboard col snapshot warning:", err);
       });
@@ -1469,7 +1558,6 @@
       console.warn("Error attaching ramakoti_leaderboard listener:", e);
     }
 
-    // Source B: users collection (guaranteed sync fallback with profile names)
     try {
       const usersQuery = query(
         collection(db, "users"),
@@ -1477,9 +1565,22 @@
         limit(10)
       );
       onSnapshot(usersQuery, (snapshot) => {
-        if (!snapshot.empty) {
-          updateDevoteeMapAndRender(snapshot.docs, false);
-        }
+        usersColMap.clear();
+        snapshot.docs.forEach(docSnap => {
+          const d = docSnap.data() || {};
+          const count = Number(d.ramakotiCount) || 0;
+          if (count > 0) {
+            const resolvedName = (d.name || d.displayName || d.email?.split("@")[0] || "శ్రీ రామభక్తులు").trim();
+            usersColMap.set(docSnap.id, {
+              uid: docSnap.id,
+              name: resolvedName,
+              displayName: resolvedName,
+              photoURL: d.photoURL || "",
+              count
+            });
+          }
+        });
+        mergeAndRenderLeaderboard();
       }, (err) => {
         console.warn("Users ramakotiCount snapshot warning:", err);
       });
@@ -1488,71 +1589,81 @@
     }
 
     /* =====================================================
-       7. USER AUTHENTICATION & PERSONAL PROFILE LISTENER
+       6. AUTHENTICATION & USER PROFILE REAL-TIME SYNC
     ===================================================== */
     let unsubUser = null;
 
-    onAuthStateChanged(auth, async (user) => {
+    function updatePersonalHeader(profileName, photoUrl) {
+      currentProfileName = profileName;
+      if (personalUserName) {
+        personalUserName.textContent = "శ్రీ " + profileName;
+      }
+      if (personalAvatar) {
+        if (photoUrl) {
+          personalAvatar.innerHTML = `<img src="${escapeHtml(photoUrl)}" alt="${escapeHtml(profileName)}" referrerpolicy="no-referrer">`;
+        } else {
+          const initial = (profileName.replace(/[^a-zA-Z0-9]/g, "").charAt(0) || "🙏").toUpperCase();
+          personalAvatar.innerHTML = `<span>${escapeHtml(initial)}</span>`;
+        }
+      }
+    }
+
+    onAuthStateChanged(auth, (user) => {
+      if (authLoadingView) authLoadingView.style.display = "none";
       if (typeof unsubUser === "function") {
         unsubUser();
         unsubUser = null;
       }
+
       currentUser = user;
 
       if (!user) {
-        authGateView.style.display = "block";
-        writerView.style.display = "none";
+        serverPersonalCount = 0;
+        pendingPersonalIncrement = 0;
+        pendingGlobalIncrement = 0;
         currentProfileName = "";
-      } else {
-        authGateView.style.display = "none";
-        writerView.style.display = "block";
-
-        // Real-Time Listener for User's personal count & Profile Username
-        const userRef = doc(db, "users", user.uid);
-        unsubUser = onSnapshot(userRef, (docSnap) => {
-          if (docSnap.exists()) {
-            const data = docSnap.data() || {};
-            // Resolve Profile Username (prioritizing 'name' set in profile section)
-            currentProfileName = (data.name || data.displayName || user.displayName || user.email?.split("@")[0] || "రామభక్తులు").trim();
-            personalUserName.textContent = "శ్రీ " + currentProfileName;
-
-            const photo = data.photoURL || user.photoURL || "";
-            if (photo) {
-              personalAvatar.innerHTML = `<img src="${photo}" alt="${currentProfileName}" referrerpolicy="no-referrer">`;
-            } else {
-              const initial = (currentProfileName.replace(/[^a-zA-Z0-9]/g, "").charAt(0) || "🙏").toUpperCase();
-              personalAvatar.innerHTML = `<span>${initial}</span>`;
-            }
-
-            const count = (data.ramakotiCount || 0) + pendingPersonalIncrement;
-            updatePersonalDisplay(count);
-
-            if (count > 0) {
-              devoteeMap.set(user.uid, {
-                uid: user.uid,
-                name: currentProfileName,
-                displayName: currentProfileName,
-                photoURL: photo,
-                count: count
-              });
-              renderFromDevoteeMap();
-            }
-          } else {
-            currentProfileName = (user.displayName || user.email?.split("@")[0] || "రామభక్తులు").trim();
-            personalUserName.textContent = "శ్రీ " + currentProfileName;
-            updatePersonalDisplay(0 + pendingPersonalIncrement);
-          }
-        }, (err) => {
-          console.warn("User count snapshot error:", err);
-        });
-
-        setTimeout(() => {
-          if (ramaInput) ramaInput.focus();
-        }, 150);
+        if (authGateView) authGateView.style.display = "block";
+        if (writerView) writerView.style.display = "none";
+        mergeAndRenderLeaderboard();
+        return;
       }
+
+      if (authGateView) authGateView.style.display = "none";
+      if (writerView) writerView.style.display = "block";
+
+      restorePendingOffline(user.uid);
+      const fallbackName = (user.displayName || user.email?.split("@")[0] || "రామభక్తులు").trim();
+      updatePersonalHeader(fallbackName, user.photoURL || "");
+      renderPersonalCounter(false);
+
+      if (pendingPersonalIncrement > 0 || pendingGlobalIncrement > 0) {
+        scheduleBatchSave();
+      }
+
+      const userRef = doc(db, "users", user.uid);
+      unsubUser = onSnapshot(userRef, (docSnap) => {
+        if (docSnap.exists()) {
+          const data = docSnap.data() || {};
+          const resolvedName = (data.name || data.displayName || user.displayName || user.email?.split("@")[0] || "రామభక్తులు").trim();
+          const photo = data.photoURL || user.photoURL || "";
+          updatePersonalHeader(resolvedName, photo);
+          serverPersonalCount = Math.max(0, Number(data.ramakotiCount) || 0);
+        } else {
+          updatePersonalHeader(fallbackName, user.photoURL || "");
+          serverPersonalCount = 0;
+        }
+        renderPersonalCounter(false);
+        mergeAndRenderLeaderboard();
+      }, (err) => {
+        console.warn("User count snapshot error:", err);
+      });
+
+      setTimeout(() => {
+        if (ramaInput) ramaInput.focus({ preventScroll: true });
+      }, 150);
     });
 
-    // Android Native App Bridge callbacks (email picker popup)
+    // Android Native App Bridge callbacks
     window.onNativeGoogleSignIn = async function(idToken) {
       try {
         await signInWithCredential(auth, GoogleAuthProvider.credential(idToken));
@@ -1563,10 +1674,9 @@
     };
 
     window.onNativeGoogleSignInError = function() {
-      // User cancelled account selection or sign-in was dismissed
+      // User cancelled account selection or dismissed sign-in
     };
 
-    // 1-Click Google Sign In
     if (googleSignInBtn) {
       googleSignInBtn.addEventListener("click", async () => {
         if (window.AndroidBridge && window.AndroidBridge.triggerGoogleSignIn) {
@@ -1575,9 +1685,18 @@
         }
         try {
           const provider = new GoogleAuthProvider();
-          provider.setCustomParameters({ prompt: 'select_account' });
+          provider.setCustomParameters({ prompt: "select_account" });
           await signInWithPopup(auth, provider);
         } catch (err) {
+          if (err && (err.code === "auth/popup-blocked" || err.code === "auth/operation-not-supported-in-this-environment")) {
+            try {
+              const provider = new GoogleAuthProvider();
+              await signInWithRedirect(auth, provider);
+              return;
+            } catch (redirectErr) {
+              console.error("Redirect sign in failed:", redirectErr);
+            }
+          }
           console.error("Google sign in failed:", err);
           alert("లాగిన్ చేయడంలో లోపం తలెత్తింది. దయచేసి ప్రొఫైల్ పేజీ నుండి ప్రయత్నించండి.");
         }
@@ -1585,125 +1704,25 @@
     }
 
     /* =====================================================
-       7. WRITING ENGINE: STRICT S-R-I-R-A-M-A VALIDATION
+       7. WRITING ENGINE: S-R-I-R-A-M-A VALIDATION & INPUT
     ===================================================== */
     function isAllowedChar(ch) {
       return /^[sriramSRIRAM\s]$/.test(ch);
     }
 
     function sanitizeInput(str) {
-      return str.toUpperCase().replace(/[^SRIAM\s]/g, "");
+      return String(str || "").toUpperCase().replace(/[^SRIAM\s]/g, "");
     }
 
     function parseSriramaCount(text) {
       if (!text) return 0;
-      const upper = text.toUpperCase();
-      // Match occurrences of "SRIRAMA", "SRI RAMA", "SRIRAM", "RAMA"
+      const upper = String(text).toUpperCase();
       const normalized = upper
         .replace(/SRI\s+RAMA/g, "SRIRAMA")
         .replace(/SRI\s+RAM\b/g, "SRIRAMA")
         .replace(/\bSRIRAM\b/g, "SRIRAMA");
       const words = normalized.split(/\s+/).filter(w => w === "SRIRAMA" || w === "RAMA");
       return words.length;
-    }
-
-    // Keyboard events: Both Space and Enter trigger submit!
-    ramaInput.addEventListener("keydown", (e) => {
-      // 1. Enter key
-      if (e.key === "Enter" || e.code === "Enter" || e.keyCode === 13) {
-        e.preventDefault();
-        handleSubmitWord();
-        return;
-      }
-
-      // 2. Space key
-      if (e.key === " " || e.code === "Space" || e.keyCode === 32) {
-        const current = ramaInput.value.trim().toUpperCase();
-        // If user typed only "SRI", allow the space so they can continue to type "SRI RAMA"
-        if (current === "SRI") {
-          return;
-        }
-        e.preventDefault();
-        handleSubmitWord();
-        return;
-      }
-
-      // 3. Functional keys
-      if (e.ctrlKey || e.altKey || e.metaKey || e.key === "Backspace" || e.key === "Tab" || e.key === "Delete" || e.key.startsWith("Arrow")) {
-        return;
-      }
-
-      // 4. Validate character is in S, R, I, R, A, M, A
-      if (e.key.length === 1 && !isAllowedChar(e.key)) {
-        e.preventDefault();
-        flashNotice();
-      }
-    });
-
-    // Mobile IME / Virtual keyboard space or submission
-    ramaInput.addEventListener("input", () => {
-      const val = ramaInput.value;
-      if (val.endsWith(" ") || val.endsWith("\n")) {
-        const count = parseSriramaCount(val);
-        if (count > 0) {
-          handleSubmitWord();
-          return;
-        }
-      }
-
-      const sanitized = sanitizeInput(ramaInput.value);
-      if (sanitized !== ramaInput.value) {
-        ramaInput.value = sanitized;
-      }
-    });
-
-    ramaInput.addEventListener("paste", (e) => {
-      e.preventDefault();
-      const text = (e.clipboardData || window.clipboardData).getData("text");
-      const clean = sanitizeInput(text);
-      document.execCommand("insertText", false, clean);
-    });
-
-    // Virtual keys on screen
-    document.querySelectorAll(".rk-key-btn[data-char]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const char = btn.dataset.char;
-        ramaInput.value += char;
-        ramaInput.focus();
-      });
-    });
-
-    if (spaceBtn) {
-      spaceBtn.addEventListener("click", () => {
-        const current = ramaInput.value.trim().toUpperCase();
-        if (current === "SRI") {
-          ramaInput.value = "SRI ";
-          ramaInput.focus();
-          return;
-        }
-        const count = parseSriramaCount(current);
-        if (count > 0) {
-          handleSubmitWord();
-        } else if (!current) {
-          ramaInput.focus();
-        } else {
-          ramaInput.value += " ";
-          ramaInput.focus();
-        }
-      });
-    }
-
-    if (backspaceBtn) {
-      backspaceBtn.addEventListener("click", () => {
-        ramaInput.value = ramaInput.value.slice(0, -1);
-        ramaInput.focus();
-      });
-    }
-
-    if (submitBtn) {
-      submitBtn.addEventListener("click", () => {
-        handleSubmitWord();
-      });
     }
 
     function flashNotice() {
@@ -1718,11 +1737,140 @@
       }
     }
 
+    if (writerForm) {
+      writerForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        handleSubmitWord();
+      });
+    }
+
+    if (ramaInput) {
+      ramaInput.addEventListener("compositionstart", () => { isComposing = true; });
+      ramaInput.addEventListener("compositionend", () => {
+        isComposing = false;
+        handleInputChange();
+      });
+
+      ramaInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.code === "Enter" || e.keyCode === 13) {
+          e.preventDefault();
+          handleSubmitWord();
+          return;
+        }
+
+        if (e.key === " " || e.code === "Space" || e.keyCode === 32) {
+          const current = ramaInput.value.trim().toUpperCase();
+          if (current === "SRI") {
+            return;
+          }
+          e.preventDefault();
+          handleSubmitWord();
+          return;
+        }
+
+        if (
+          e.ctrlKey || e.altKey || e.metaKey ||
+          e.key === "Backspace" || e.key === "Tab" ||
+          e.key === "Delete" || e.key === "Unidentified" ||
+          (e.key && e.key.startsWith("Arrow"))
+        ) {
+          return;
+        }
+
+        if (e.key && e.key.length === 1 && !isAllowedChar(e.key)) {
+          e.preventDefault();
+          flashNotice();
+        }
+      });
+
+      ramaInput.addEventListener("input", () => {
+        if (!isComposing) {
+          handleInputChange();
+        }
+      });
+
+      ramaInput.addEventListener("paste", (e) => {
+        e.preventDefault();
+        const text = (e.clipboardData || window.clipboardData).getData("text");
+        const clean = sanitizeInput(text);
+        const start = ramaInput.selectionStart ?? ramaInput.value.length;
+        const end = ramaInput.selectionEnd ?? ramaInput.value.length;
+        ramaInput.value = ramaInput.value.slice(0, start) + clean + ramaInput.value.slice(end);
+      });
+    }
+
+    function handleInputChange() {
+      if (!ramaInput) return;
+      const raw = ramaInput.value;
+      const hasTrailingSpaceOrNewline = raw.endsWith(" ") || raw.endsWith("\n");
+      const sanitized = sanitizeInput(raw);
+
+      if (hasTrailingSpaceOrNewline) {
+        const count = parseSriramaCount(sanitized);
+        if (count > 0) {
+          ramaInput.value = sanitized;
+          handleSubmitWord();
+          return;
+        }
+      }
+
+      if (sanitized !== raw) {
+        ramaInput.value = sanitized;
+      }
+    }
+
+    // Virtual Tap Keys
+    document.querySelectorAll(".rk-key-btn[data-char]").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        if (!ramaInput) return;
+        const char = btn.dataset.char || "";
+        ramaInput.value = sanitizeInput(ramaInput.value + char);
+        if (e && e.pointerType !== "touch") {
+          ramaInput.focus({ preventScroll: true });
+        }
+      });
+    });
+
+    if (spaceBtn) {
+      spaceBtn.addEventListener("click", (e) => {
+        if (!ramaInput) return;
+        const current = ramaInput.value.trim().toUpperCase();
+        if (current === "SRI") {
+          ramaInput.value = "SRI ";
+          if (e && e.pointerType !== "touch") ramaInput.focus({ preventScroll: true });
+          return;
+        }
+        if (parseSriramaCount(current) > 0) {
+          handleSubmitWord();
+        } else {
+          if (current) ramaInput.value += " ";
+          if (e && e.pointerType !== "touch") ramaInput.focus({ preventScroll: true });
+        }
+      });
+    }
+
+    if (backspaceBtn) {
+      backspaceBtn.addEventListener("click", (e) => {
+        if (!ramaInput) return;
+        ramaInput.value = ramaInput.value.slice(0, -1);
+        if (e && e.pointerType !== "touch") ramaInput.focus({ preventScroll: true });
+      });
+    }
+
+    if (submitBtn) {
+      submitBtn.addEventListener("click", (e) => {
+        // Prevent double-submit when button is inside #writerForm
+        if (writerForm && submitBtn.type === "submit") return;
+        e.preventDefault();
+        handleSubmitWord();
+      });
+    }
+
     /* =====================================================
-       8. SUBMIT & REAL-TIME SYNC
+       8. SUBMIT & ATOMIC REAL-TIME SYNC ENGINE
     ===================================================== */
     function handleSubmitWord() {
-      if (!currentUser) return;
+      if (!currentUser || !ramaInput) return;
 
       const raw = ramaInput.value.trim().toUpperCase();
       const countToAdd = parseSriramaCount(raw);
@@ -1731,7 +1879,9 @@
         if (!raw) {
           ramaInput.placeholder = "ముందుగా 'SRIRAMA' అని టైప్ చేయండి!";
           setTimeout(() => {
-            ramaInput.placeholder = "ఇక్కడ 'SRIRAMA' అని టైప్ చేయండి... (Space లేదా Enter నొక్కండి)";
+            if (ramaInput) {
+              ramaInput.placeholder = "ఇక్కడ 'SRIRAMA' అని టైప్ చేయండి... (Space లేదా Enter నొక్కండి)";
+            }
           }, 1500);
         } else {
           flashNotice();
@@ -1739,35 +1889,23 @@
         return;
       }
 
-      // Valid word submitted!
+      // 1. Clear input & show feedback ripple immediately
       ramaInput.value = "";
-      ramaInput.focus();
-
-      // Trigger floating animation
       createFloatingRipple("+ " + countToAdd + " శ్రీరామ 🙏");
 
-      // Haptic feedback
       if (navigator.vibrate) {
-        try { navigator.vibrate(35); } catch(e) {}
+        try { navigator.vibrate(35); } catch (e) {}
       }
 
-      // 1. Update local personal & global counters immediately (Zero lag)
-      personalTotal += countToAdd;
-      personalCountVal.textContent = formatIndianNumber(personalTotal);
+      // 2. Queue pending increments & persist locally for crash/offline safety
+      pendingPersonalIncrement += countToAdd;
+      pendingGlobalIncrement += countToAdd;
+      persistPendingOffline();
 
-      globalCompleted += countToAdd;
-      updateGlobalDisplay(globalCompleted);
-
-      // 2. Real-time Leaderboard update locally immediately with profile name!
-      const myName = currentProfileName || currentUser.displayName || currentUser.email?.split("@")[0] || "శ్రీ రామభక్తులు";
-      devoteeMap.set(currentUser.uid, {
-        uid: currentUser.uid,
-        name: myName,
-        displayName: myName,
-        photoURL: currentUser.photoURL || "",
-        count: personalTotal
-      });
-      renderFromDevoteeMap();
+      // 3. Update UI counters & leaderboard immediately (zero lag)
+      renderPersonalCounter(true);
+      renderGlobalCounter();
+      mergeAndRenderLeaderboard();
 
       const scoreEl = document.getElementById("lbScore_" + currentUser.uid);
       if (scoreEl) {
@@ -1776,35 +1914,40 @@
         scoreEl.classList.add("bump");
       }
 
-      // 3. Batch save to Firestore
-      pendingPersonalIncrement += countToAdd;
-      pendingGlobalIncrement += countToAdd;
+      setSyncStatus("⏳ భద్రపరుస్తున్నాము...", "#ffd166");
 
+      // 4. Schedule batched Firestore sync
       scheduleBatchSave();
     }
 
     function scheduleBatchSave() {
       clearTimeout(batchSaveTimer);
-      batchSaveTimer = setTimeout(flushBatchSave, 600);
+      batchSaveTimer = setTimeout(flushBatchSave, BATCH_DELAY_MS);
     }
 
     async function flushBatchSave() {
-      if (!currentUser) return;
+      if (!currentUser || isFlushing) return;
       const pInc = pendingPersonalIncrement;
       const gInc = pendingGlobalIncrement;
       if (pInc <= 0 && gInc <= 0) return;
 
-      pendingPersonalIncrement = 0;
-      pendingGlobalIncrement = 0;
-
+      isFlushing = true;
+      const uid = currentUser.uid;
       const profileName = currentProfileName || currentUser.displayName || currentUser.email?.split("@")[0] || "శ్రీ రామభక్తులు";
       const photo = currentUser.photoURL || "";
       const email = currentUser.email || "";
 
-      // 1. Personal count increment in users/{uid} (stores profile username as both 'name' and 'displayName')
+      // Consume pending amounts into this flush batch; restore cleanly only on write failure
+      pendingPersonalIncrement = 0;
+      pendingGlobalIncrement = 0;
+      persistPendingOffline();
+
+      let userWriteOk = true;
+      let globalWriteOk = true;
+
       if (pInc > 0) {
         try {
-          const userRef = doc(db, "users", currentUser.uid);
+          const userRef = doc(db, "users", uid);
           await setDoc(userRef, {
             name: profileName,
             displayName: profileName,
@@ -1814,12 +1957,12 @@
             lastRamakotiAt: serverTimestamp()
           }, { merge: true });
         } catch (err) {
+          userWriteOk = false;
           console.error("Firestore Ramakoti user sync error:", err);
           pendingPersonalIncrement += pInc;
         }
       }
 
-      // 2. Global count increment in ramakoti/global
       if (gInc > 0) {
         try {
           const globalRef = doc(db, "ramakoti", "global");
@@ -1828,34 +1971,61 @@
             lastUpdated: serverTimestamp()
           }, { merge: true });
         } catch (err) {
+          globalWriteOk = false;
           console.error("Firestore Ramakoti global sync error:", err);
           pendingGlobalIncrement += gInc;
         }
       }
 
-      // 3. Real-Time Leaderboard in ramakoti_leaderboard/{uid}
+      // Sync leaderboard entry using authoritative server total when available
       try {
-        const lbRef = doc(db, "ramakoti_leaderboard", currentUser.uid);
+        const userSnap = await getDoc(doc(db, "users", uid));
+        const authoritativeTotal = userSnap.exists()
+          ? Math.max(Number(userSnap.data().ramakotiCount) || 0, getDisplayedPersonal())
+          : getDisplayedPersonal();
+
+        if (authoritativeTotal > serverPersonalCount) {
+          serverPersonalCount = authoritativeTotal;
+        }
+
+        const lbRef = doc(db, "ramakoti_leaderboard", uid);
         await setDoc(lbRef, {
-          uid: currentUser.uid,
+          uid,
           name: profileName,
           displayName: profileName,
           email: email,
           photoURL: photo,
-          count: personalTotal,
+          count: authoritativeTotal,
           updatedAt: serverTimestamp()
         }, { merge: true });
       } catch (err) {
         console.error("Firestore Ramakoti leaderboard sync error:", err);
       }
+
+      persistPendingOffline();
+      isFlushing = false;
+
+      if (!userWriteOk || !globalWriteOk) {
+        setSyncStatus("⚠️ నెట్‌వర్క్ సమస్య — మళ్లీ ప్రయత్నిస్తున్నాము...", "#ff8b8b");
+        scheduleBatchSave();
+      } else if (pendingPersonalIncrement > 0 || pendingGlobalIncrement > 0) {
+        flushBatchSave();
+      } else {
+        setSyncStatus("✓ భద్రపరచబడింది", "#7be495");
+        renderPersonalCounter(false);
+        renderGlobalCounter();
+        mergeAndRenderLeaderboard();
+      }
     }
 
     function flushPendingIfNeeded() {
+      persistPendingOffline();
       if (pendingPersonalIncrement > 0 || pendingGlobalIncrement > 0) {
         flushBatchSave();
       }
     }
 
+    window.addEventListener("online", flushPendingIfNeeded);
     window.addEventListener("beforeunload", flushPendingIfNeeded);
     window.addEventListener("pagehide", flushPendingIfNeeded);
     document.addEventListener("visibilitychange", () => {
@@ -1870,7 +2040,7 @@
       el.className = "rk-floating-particle";
       el.textContent = text;
 
-      const rect = ramaInput.getBoundingClientRect();
+      const rect = ramaInput ? ramaInput.getBoundingClientRect() : { left: window.innerWidth / 2, top: window.innerHeight / 2, width: 0, height: 0 };
       const x = rect.left + rect.width / 2;
       const y = rect.top + rect.height / 2;
 
@@ -1882,7 +2052,6 @@
         el.remove();
       }, 1200);
     }
-
   </script>
 
 </body>
