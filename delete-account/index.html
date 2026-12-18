@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account &amp; Data Deletion - Sannivesham | ఖాతా తొలగింపు</title>
+  <meta name="description" content="Request permanent deletion of your Sannivesham account and associated data by contacting web.sannivesham@gmail.com.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/png" href="../images/logo.png">
+  <link rel="canonical" href="https://sannivesham.com/delete-account/">
+
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../style.css">
+
+  <style>
+    .del-card {
+      background: rgba(15, 8, 3, 0.84);
+      border: 1px solid rgba(255, 209, 102, 0.32);
+      border-radius: 22px;
+      padding: 28px 24px;
+      margin: 22px 0;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .del-email-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      background: rgba(255, 209, 102, 0.1);
+      border: 1px solid rgba(255, 209, 102, 0.42);
+      border-radius: 14px;
+      margin: 16px 0;
+    }
+
+    .del-email-text {
+      font-family: "Outfit", sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #ffd166;
+      word-break: break-all;
+    }
+
+    .del-form-group {
+      margin-bottom: 14px;
+    }
+
+    .del-label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #ffe8b3;
+      margin-bottom: 6px;
+    }
+
+    .del-input,
+    .del-textarea {
+      width: 100%;
+      background: rgba(36, 18, 8, 0.88);
+      border: 1px solid rgba(255, 209, 102, 0.35);
+      color: #fff8eb;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+      outline: none;
+      box-sizing: border-box;
+      font-family: inherit;
+    }
+
+    .del-input:focus,
+    .del-textarea:focus {
+      border-color: #ffd166;
+      box-shadow: 0 0 12px rgba(255, 209, 102, 0.22);
+    }
+
+    .del-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .del-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #d4af37, #ffd166);
+      color: #120703;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-size: 0.98rem;
+      font-weight: 800;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .del-btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(255, 209, 102, 0.35);
+    }
+
+    .del-btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(255, 209, 102, 0.12);
+      color: #ffd166;
+      border: 1px solid rgba(255, 209, 102, 0.45);
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .del-btn-secondary:hover {
+      background: rgba(255, 209, 102, 0.22);
+    }
+
+    .del-status-msg {
+      margin-top: 12px;
+      font-size: 0.9rem;
+      color: #7be495;
+      min-height: 20px;
+    }
+  </style>
+</head>
+<body class="about-body">
+
+  <div class="about-bg"></div>
+
+  <nav class="glass-navbar">
+    <a href="/profile/">← ప్రొఫైల్</a>
+    <a href="/">ప్రారంభం (Home)</a>
+    <a href="/about/privacy-policy.html">Privacy Policy</a>
+  </nav>
+
+  <section class="about-page">
+    <div class="about-main-box">
+
+      <h1>Account &amp; Data Deletion – Sannivesham</h1>
+      <p><strong>ఖాతా మరియు డేటా తొలగింపు విజ్ఞప్తి (Sannivesham App &amp; Website)</strong></p>
+
+      <p>
+        At <strong>Sannivesham</strong>, you have full control over your account and personal information.
+        If you wish to permanently delete your Sannivesham account and associated personal data, please
+        send an email request to our support team at:
+      </p>
+
+      <div class="del-email-banner">
+        <span class="del-email-text">📧 web.sannivesham@gmail.com</span>
+        <a id="directMailLink" href="mailto:web.sannivesham@gmail.com?subject=Sannivesham%20Account%20Deletion%20Request" class="del-btn-primary">
+          ✉️ Email Us Now
+        </a>
+      </div>
+
+      <!-- Quick Request Mail Composer -->
+      <div class="del-card">
+        <h2 style="margin-top: 0;">Send Deletion Request / తొలగింపు అభ్యర్థన పంపండి</h2>
+        <p style="font-size: 0.93rem; opacity: 0.9;">
+          Enter your registered email address below to pre-fill your deletion email to
+          <strong>web.sannivesham@gmail.com</strong>.
+        </p>
+
+        <form id="deleteRequestForm">
+          <div class="del-form-group">
+            <label class="del-label" for="accountEmail">Registered Email Address (నమోదు చేసిన ఈమెయిల్) *</label>
+            <input type="email" id="accountEmail" class="del-input" placeholder="you@example.com" required>
+          </div>
+
+          <div class="del-form-group">
+            <label class="del-label" for="accountName">Display Name (పేరు - Optional)</label>
+            <input type="text" id="accountName" class="del-input" placeholder="Your Sannivesham profile name">
+          </div>
+
+          <div class="del-form-group">
+            <label class="del-label" for="deleteReason">Reason / Additional Notes (కారణం - Optional)</label>
+            <textarea id="deleteReason" class="del-textarea" rows="3" placeholder="Optional details for our support team..."></textarea>
+          </div>
+
+          <div class="del-actions">
+            <button type="submit" class="del-btn-primary">📧 Mail to web.sannivesham@gmail.com</button>
+            <button type="button" id="copyEmailBtn" class="del-btn-secondary">📋 Copy Email &amp; Message</button>
+          </div>
+
+          <div id="delStatusMsg" class="del-status-msg"></div>
+        </form>
+      </div>
+
+      <h2>Steps to Delete Your Account</h2>
+      <ol>
+        <li>Send an email to <strong>web.sannivesham@gmail.com</strong> from the email address linked to your Sannivesham account (or specify the registered Google/email address in the message).</li>
+        <li>Use the subject line: <strong>Sannivesham Account Deletion Request</strong>.</li>
+        <li>Our team may reply once to verify account ownership before permanent deletion.</li>
+      </ol>
+
+      <h2>What Data Will Be Deleted</h2>
+      <ul>
+        <li>Your Sannivesham authentication account (Google / Email UID &amp; login credentials).</li>
+        <li>Your profile details (name, email address, profile photo URL, visit streaks).</li>
+        <li>Your saved quiz scores, leaderboard entries, and personal activity data linked to your UID.</li>
+      </ul>
+
+      <h2>Data Retention &amp; Processing Timeline</h2>
+      <p>
+        Once verified, your account and personal profile data are permanently deleted within
+        <strong>7 business days</strong> (and no later than 30 days). Aggregated, non-identifiable statistics or
+        records required by applicable Indian law (such as payment transaction receipts, if any) may be retained
+        solely for legal and accounting compliance.
+      </p>
+
+      <h2>తెలుగులో సూచనలు (Telugu Summary)</h2>
+      <p>
+        మీ సన్నివేశం (Sannivesham) ఖాతాను మరియు వ్యక్తిగత వివరాలను శాశ్వతంగా తొలగించాలనుకుంటే, దయచేసి మీ ఖాతాకు అనుసంధానమైన ఈమెయిల్ చిరునామా వివరాలతో <strong>web.sannivesham@gmail.com</strong> కు ఈమెయిల్ పంపండి. మీ అభ్యర్థనను నిర్ధారించిన తర్వాత 7 పని దినాలలోపు మీ ఖాతా మరియు డేటా శాశ్వతంగా తొలగించబడతాయి.
+      </p>
+
+    </div>
+  </section>
+
+  <footer class="simple-footer">
+    <a href="/about/privacy-policy.html" class="privacy-btn">Privacy Policy</a>
+    <p class="footer-copy">© 2026 Sannivesham. All Rights Reserved.</p>
+  </footer>
+
+  <script src="../script.js"></script>
+  <script>
+    (function () {
+      const form = document.getElementById("deleteRequestForm");
+      const emailInput = document.getElementById("accountEmail");
+      const nameInput = document.getElementById("accountName");
+      const reasonInput = document.getElementById("deleteReason");
+      const copyBtn = document.getElementById("copyEmailBtn");
+      const statusMsg = document.getElementById("delStatusMsg");
+      const TARGET_EMAIL = "web.sannivesham@gmail.com";
+
+      function buildMessage() {
+        const regEmail = (emailInput && emailInput.value.trim()) || "[Your Registered Email]";
+        const profName = (nameInput && nameInput.value.trim()) || "[Your Profile Name]";
+        const reason = (reasonInput && reasonInput.value.trim()) || "Please delete my Sannivesham account and associated data.";
+        const subject = "Sannivesham Account Deletion Request";
+        const body = [
+          "Hello Sannivesham Team,",
+          "",
+          "I would like to request permanent deletion of my Sannivesham account and personal data.",
+          "",
+          "Registered Email: " + regEmail,
+          "Profile Name: " + profName,
+          "Notes: " + reason,
+          "",
+          "Thank you."
+        ].join("\n");
+        return { subject, body };
+      }
+
+      if (form) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const { subject, body } = buildMessage();
+          const mailtoUrl =
+            "mailto:" + TARGET_EMAIL +
+            "?subject=" + encodeURIComponent(subject) +
+            "&body=" + encodeURIComponent(body);
+          window.location.href = mailtoUrl;
+          if (statusMsg) {
+            statusMsg.textContent = "✓ Opening your email app addressed to " + TARGET_EMAIL + "...";
+          }
+        });
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener("click", function () {
+          const { subject, body } = buildMessage();
+          const fullText = "To: " + TARGET_EMAIL + "\nSubject: " + subject + "\n\n" + body;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(fullText).then(function () {
+              if (statusMsg) statusMsg.textContent = "✓ Copied email address and request template to clipboard!";
+            }).catch(function () {
+              if (statusMsg) statusMsg.textContent = "Please email " + TARGET_EMAIL + " directly.";
+            });
+          } else {
+            if (statusMsg) statusMsg.textContent = "Please email " + TARGET_EMAIL + " directly.";
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
